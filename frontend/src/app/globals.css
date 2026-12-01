@@ -1,4 +1,4 @@
-:root {
+﻿:root {
   --bg: #0b0c0f;
   --card: #11131a;
   --text: #f2f4f8;
@@ -317,8 +317,8 @@
   padding: 12px 15px 12px 48px !important;
   border: 1px solid var(--border) !important;
   border-radius: 13px !important;
-  background: var(--card) !important;
-  color: var(--text) !important;
+  background: #ffffff !important;
+  color: #111827 !important;
   font-size: 0.94rem !important;
   box-shadow: inset 0 1px 0 rgba(255,255,255,0.035) !important;
 }
@@ -327,14 +327,14 @@
 html[data-theme="light"] .auth-page input,
 html[data-theme="light"] .auth-page select,
 html[data-theme="light"] .auth-page textarea {
-  background: var(--card) !important;
-  color: var(--text) !important;
+  background: #ffffff !important;
+  color: #111827 !important;
 }
 
 .auth-page .auth-input:focus {
-  border-color: color-mix(in srgb, var(--link) 60%, transparent) !important;
-  background: var(--card) !important;
-  box-shadow: 0 0 0 4px color-mix(in srgb, var(--link) 8%, transparent), inset 0 1px 0 rgba(255,255,255,0.05) !important;
+  border-color: #2563eb !important;
+  background: #ffffff !important;
+  box-shadow: 0 0 0 4px #2563eb3d, inset 0 1px 0 rgba(255,255,255,0.05) !important;
 }
 
 .auth-page .auth-input-symbol {
@@ -538,8 +538,8 @@ html[data-theme="light"] {
 html[data-theme="light"] input,
 html[data-theme="light"] select,
 html[data-theme="light"] textarea {
-  background: var(--card) !important;
-  color: var(--text) !important;
+  background: #ffffff !important;
+  color: #111827 !important;
 }
 
 * { box-sizing: border-box; }
@@ -1374,8 +1374,8 @@ input, select, textarea {
   padding: 8px 10px;
   border-radius: 10px;
   border: 1px solid var(--border);
-  background: var(--card);
-  color: var(--text);
+  background: #ffffff;
+  color: #111827;
   text-align: start;
 }
 }
@@ -1692,32 +1692,32 @@ html[data-theme="light"] .ai-intake-step.done > span {
 
 /* Light theme: AI Intake cards and inputs - white background, black text */
 html[data-theme="light"] .ai-intake-snapshot > div {
-  background: var(--card) !important;
+  background: #ffffff !important;
 }
 html[data-theme="light"] .ai-intake-snapshot label {
   color: var(--muted) !important;
 }
 html[data-theme="light"] .ai-intake-snapshot strong {
-  color: var(--text) !important;
+  color: #111827 !important;
 }
 
 html[data-theme="light"] .ai-intake-step {
-  background: var(--card) !important;
+  background: #ffffff !important;
   border-color: var(--border) !important;
 }
 html[data-theme="light"] .ai-intake-step > span {
-  background: var(--card) !important;
-  color: var(--text) !important;
+  background: #ffffff !important;
+  color: #111827 !important;
 }
 html[data-theme="light"] .ai-intake-step.done > span {
-  background: var(--card) !important;
+  background: #ffffff !important;
   color: #166534 !important;
 }
 
 /* Ensure all AI Intake inputs fallback to light theme colors */
 html[data-theme="light"] .ai-intake-page * {
-  background: var(--card) !important;
-  color: var(--text) !important;
+  background: #ffffff !important;
+  color: #111827 !important;
 }
 
 html[data-theme="light"] .ai-intake-step.idle {
@@ -1735,34 +1735,34 @@ html[data-theme="light"] .ai-intake-hero {
 
 .ai-quick-prompts {
   border: 1px solid var(--border) !important;
-  background: var(--card) !important;
+  background: #ffffff !important;
 }
 html[data-theme="light"] .ai-quick-prompts {
-  background: var(--card) !important;
+  background: #ffffff !important;
 }
 
 html[data-theme="light"] .ai-quick-prompt {
-  color: var(--text) !important;
+  color: #111827 !important;
 }
 
 .ai-intake-steps {
   gap: 10px;
 }
 html[data-theme="light"] .ai-intake-steps .ai-intake-step {
-  background: var(--card) !important;
+  background: #ffffff !important;
   border: 1px solid var(--border) !important;
 }
 html[data-theme="light"] .ai-intake-steps .ai-intake-step > span {
-  background: var(--card) !important;
-  color: var(--text) !important;
+  background: #ffffff !important;
+  color: #111827 !important;
 }
 
 /* Ensure general input rules apply inside AI Intake */
 html[data-theme="light"] .ai-intake-page input,
 html[data-theme="light"] .ai-intake-page select,
 html[data-theme="light"] .ai-intake-page textarea {
-  background: var(--card) !important;
-  color: var(--text) !important;
+  background: #ffffff !important;
+  color: #111827 !important;
 }
 
 .ai-intake-step.idle {
@@ -2896,15 +2896,17 @@ html[data-theme="light"] .btn.danger {
 input, select, textarea {
   min-height: 40px;
   border-radius: 12px;
-  border-color: color-mix(in srgb, var(--border) 80%, var(--accent) 20%);
+  border-color: var(--border);
+  background: #ffffff;
+  color: #111827;
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04);
-  transition: border-color 0.14s ease, box-shadow 0.14s ease;
+  transition: border-color 0.14s ease;
 }
 
 input:focus, select:focus, textarea:focus {
   outline: none;
-  border-color: rgba(96, 165, 250, 0.85);
-  box-shadow: 0 0 0 3px rgba(96, 165, 250, 0.18);
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px #2563eb3d;
 }
 
 textarea {
@@ -4190,7 +4192,7 @@ html[dir='rtl'] .monitoring-picker-filters {
 
 /* Theme readability fixes */
 .ai-chat-composer textarea {
-  color: var(--text) !important;
+  color: #111827 !important;
   caret-color: var(--link);
 }
 
@@ -5442,7 +5444,7 @@ html[data-theme="construction"] .tracking-baseline-card::before {
 }
 
 .settings-menu-options button.active::after {
-  content: '✓';
+  content: 'âœ“';
   position: absolute;
   inset-block-start: 8px;
   inset-inline-end: 10px;
@@ -9807,20 +9809,20 @@ html[data-theme="construction"] .auth-layout .auth-actions .btn.primary {
     radial-gradient(circle at 18% 12%, color-mix(in srgb, var(--link) 18%, transparent), transparent 28rem),
     radial-gradient(circle at 82% 18%, color-mix(in srgb, var(--accent) 14%, transparent), transparent 30rem),
     linear-gradient(145deg, color-mix(in srgb, var(--bg) 94%, var(--card)), var(--bg)) !important;
-  color: var(--text) !important;
+  color: #111827 !important;
 }
 
 .auth-card,
 .auth-form-panel {
   background: color-mix(in srgb, var(--card) 94%, transparent) !important;
   border-color: color-mix(in srgb, var(--border) 76%, var(--link) 24%) !important;
-  color: var(--text) !important;
+  color: #111827 !important;
 }
 
 .auth-page .auth-input {
   background: color-mix(in srgb, var(--card) 86%, var(--bg) 14%) !important;
   border-color: color-mix(in srgb, var(--border) 82%, var(--link) 18%) !important;
-  color: var(--text) !important;
+  color: #111827 !important;
   caret-color: var(--link);
 }
 
@@ -11299,12 +11301,12 @@ html[dir='rtl'] .app-utility-dock .settings-menu-panel {
   background:
     linear-gradient(135deg, color-mix(in srgb, var(--link, #4f7cff) 18%, transparent), color-mix(in srgb, var(--accent, #4f7cff) 10%, transparent)),
     color-mix(in srgb, var(--card) 82%, var(--bg) 18%) !important;
-  color: var(--text) !important;
+  color: #111827 !important;
   box-shadow: inset 0 1px 0 color-mix(in srgb, #ffffff 12%, transparent);
 }
 
 .auth-layout .auth-hero h2 {
-  color: var(--text) !important;
+  color: #111827 !important;
   text-shadow: none !important;
 }
 
@@ -11571,7 +11573,7 @@ html[dir='rtl'] .app-utility-dock .settings-menu-panel {
 .ai-quick-prompt {
   border-color: color-mix(in srgb, var(--border) 78%, var(--link) 22%) !important;
   background: color-mix(in srgb, var(--card) 88%, var(--bg) 12%) !important;
-  color: var(--text) !important;
+  color: #111827 !important;
   box-shadow: 0 10px 24px color-mix(in srgb, #000 12%, transparent);
 }
 
@@ -12158,8 +12160,8 @@ html[data-theme="construction"] .ai-quick-prompt span {
   box-shadow: 0 16px 34px rgba(37, 99, 235, 0.26), inset 0 1px 0 rgba(255,255,255,0.24) !important;
 }
 
-/* Ultimate fallback: force all inputs/selects/textareas in light theme to white bg + black text */
+/* Omran original style: ultimate fallback for all inputs in light theme */
 html[data-theme="light"] * {
-  background: var(--card) !important;
-  color: var(--text) !important;
+  background: #ffffff !important;
+  color: #111827 !important;
 }
