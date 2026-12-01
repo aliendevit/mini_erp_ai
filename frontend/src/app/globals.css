@@ -315,18 +315,18 @@
 .auth-page .auth-input {
   min-height: 52px !important;
   padding: 12px 15px 12px 48px !important;
-  border: 1px solid rgba(148, 163, 184, 0.22) !important;
+  border: 1px solid var(--border) !important;
   border-radius: 13px !important;
-  background: rgba(2, 6, 23, 0.66) !important;
-  color: #f8fafc !important;
+  background: var(--card) !important;
+  color: var(--text) !important;
   font-size: 0.94rem !important;
   box-shadow: inset 0 1px 0 rgba(255,255,255,0.035) !important;
 }
 
 .auth-page .auth-input:focus {
-  border-color: rgba(96, 165, 250, 0.78) !important;
-  background: rgba(5, 12, 25, 0.90) !important;
-  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.15), inset 0 1px 0 rgba(255,255,255,0.05) !important;
+  border-color: color-mix(in srgb, var(--link) 60%, transparent) !important;
+  background: var(--card) !important;
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--link) 8%, transparent), inset 0 1px 0 rgba(255,255,255,0.05) !important;
 }
 
 .auth-page .auth-input-symbol {
@@ -516,14 +516,14 @@
 
 /* Light theme (toggle) */
 html[data-theme="light"] {
-  --bg: #f6f7fb;
+  --bg: #ffffff;
   --card: #ffffff;
-  --text: #101318;
-  --muted: #4b5563;
-  --border: rgba(15, 23, 42, 0.15);
+  --text: #111827;
+  --muted: #6b7280;
+  --border: rgba(17, 24, 39, 0.15);
   --link: #2563eb;
-  --btnBg: rgba(15, 23, 42, 0.06);
-  --btnBgHover: rgba(15, 23, 42, 0.10);
+  --btnBg: rgba(17, 24, 39, 0.06);
+  --btnBgHover: rgba(17, 24, 39, 0.10);
 }
 
 * { box-sizing: border-box; }
@@ -1358,18 +1358,10 @@ input, select, textarea {
   padding: 8px 10px;
   border-radius: 10px;
   border: 1px solid var(--border);
-  /*
-    IMPORTANT:
-    Native <select> dropdown options are often rendered with a light background
-    by the browser/OS. If we keep white text (dark theme), the options can look
-    "white on white" and become unreadable.
-
-    Easiest fix: render all form controls with a light background + dark text.
-    (We can add a proper light/dark toggle later if desired.)
-  */
-  background: rgba(255, 255, 255, 0.96);
-  color: #0b0c0f;
+  background: var(--card);
+  color: var(--text);
   text-align: start;
+}
 }
 
 input[type="checkbox"] {
@@ -2211,7 +2203,8 @@ html[dir='rtl'] .ai-chat-composer-actions {
 .ai-form-card input,
 .ai-form-card textarea,
 .ai-form-card select {
-  background-color: rgba(2, 6, 23, 0.36);
+  background: var(--card);
+  color: var(--text);
 }
 
 .ai-site-card input,
