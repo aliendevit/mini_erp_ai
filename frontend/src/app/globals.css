@@ -1674,6 +1674,75 @@ html[data-theme="light"] .ai-intake-step.done > span {
   color: #166534;
 }
 
+/* Light theme: AI Intake cards and inputs - white background, black text */
+html[data-theme="light"] .ai-intake-snapshot > div {
+  background: var(--card) !important;
+}
+html[data-theme="light"] .ai-intake-snapshot label {
+  color: var(--muted) !important;
+}
+html[data-theme="light"] .ai-intake-snapshot strong {
+  color: var(--text) !important;
+}
+
+html[data-theme="light"] .ai-intake-step {
+  background: var(--card) !important;
+  border-color: var(--border) !important;
+}
+html[data-theme="light"] .ai-intake-step > span {
+  background: var(--card) !important;
+  color: var(--text) !important;
+}
+html[data-theme="light"] .ai-intake-step.done > span {
+  background: var(--card) !important;
+  color: #166534 !important;
+}
+
+html[data-theme="light"] .ai-intake-step.idle {
+  opacity: 1;
+}
+
+.ai-intake-hero {
+  border: 1px solid var(--border) !important;
+}
+html[data-theme="light"] .ai-intake-hero {
+  background:
+    radial-gradient(circle at top left, rgba(59, 130, 246, 0.1), transparent 34%),
+    var(--bg) !important;
+}
+
+.ai-quick-prompts {
+  border: 1px solid var(--border) !important;
+  background: var(--card) !important;
+}
+html[data-theme="light"] .ai-quick-prompts {
+  background: var(--card) !important;
+}
+
+html[data-theme="light"] .ai-quick-prompt {
+  color: var(--text) !important;
+}
+
+.ai-intake-steps {
+  gap: 10px;
+}
+html[data-theme="light"] .ai-intake-steps .ai-intake-step {
+  background: var(--card) !important;
+  border: 1px solid var(--border) !important;
+}
+html[data-theme="light"] .ai-intake-steps .ai-intake-step > span {
+  background: var(--card) !important;
+  color: var(--text) !important;
+}
+
+/* Ensure general input rules apply inside AI Intake */
+html[data-theme="light"] .ai-intake-page input,
+html[data-theme="light"] .ai-intake-page select,
+html[data-theme="light"] .ai-intake-page textarea {
+  background: var(--card) !important;
+  color: var(--text) !important;
+}
+
 .ai-intake-step.idle {
   opacity: 0.72;
 }
