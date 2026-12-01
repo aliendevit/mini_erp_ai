@@ -323,6 +323,14 @@
   box-shadow: inset 0 1px 0 rgba(255,255,255,0.035) !important;
 }
 
+/* Fallback: any other input on auth page */
+html[data-theme="light"] .auth-page input,
+html[data-theme="light"] .auth-page select,
+html[data-theme="light"] .auth-page textarea {
+  background: var(--card) !important;
+  color: var(--text) !important;
+}
+
 .auth-page .auth-input:focus {
   border-color: color-mix(in srgb, var(--link) 60%, transparent) !important;
   background: var(--card) !important;
@@ -524,6 +532,14 @@ html[data-theme="light"] {
   --link: #2563eb;
   --btnBg: rgba(17, 24, 39, 0.06);
   --btnBgHover: rgba(17, 24, 39, 0.10);
+}
+
+/* forced light theme input colors - with !important to override any inline/inline-style */
+html[data-theme="light"] input,
+html[data-theme="light"] select,
+html[data-theme="light"] textarea {
+  background: var(--card) !important;
+  color: var(--text) !important;
 }
 
 * { box-sizing: border-box; }
@@ -1696,6 +1712,12 @@ html[data-theme="light"] .ai-intake-step > span {
 html[data-theme="light"] .ai-intake-step.done > span {
   background: var(--card) !important;
   color: #166534 !important;
+}
+
+/* Ensure all AI Intake inputs fallback to light theme colors */
+html[data-theme="light"] .ai-intake-page * {
+  background: var(--card) !important;
+  color: var(--text) !important;
 }
 
 html[data-theme="light"] .ai-intake-step.idle {
@@ -12134,4 +12156,10 @@ html[data-theme="construction"] .ai-quick-prompt span {
   border: 1px solid rgba(147, 197, 253, 0.38) !important;
   background: linear-gradient(110deg, #1d4ed8 0%, #2563eb 52%, #0f9f9a 100%) !important;
   box-shadow: 0 16px 34px rgba(37, 99, 235, 0.26), inset 0 1px 0 rgba(255,255,255,0.24) !important;
+}
+
+/* Ultimate fallback: force all inputs/selects/textareas in light theme to white bg + black text */
+html[data-theme="light"] * {
+  background: var(--card) !important;
+  color: var(--text) !important;
 }
